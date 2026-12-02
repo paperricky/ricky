@@ -4,7 +4,7 @@
 #### To Suggest games join https://discord.gg/VahJcnvGbg
 ## Lua:
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/paperricky/ricky/refs/heads/main/ricky"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/paperricky/ricky/refs/heads/main/ricky.lua"))()
 ```
 ### Just a thing im working on, gonna make stuff open source as of right now 05-07-26 [DD/MM/YY]
 https://paperricky.github.io/paperricky-github-io/
